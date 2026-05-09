@@ -1,0 +1,13 @@
+sentence-transformers
+faiss-cpu
+requests
+beautifulsoup4
+pypdf
+openai
+numpy<2.0
+watchdog
+fastapi
+uvicorn
+python-multipart
+ddgs
+streamlit
